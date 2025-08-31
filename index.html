@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>MrTech237 | Trading</title>
+    <meta name="description" content="Trader professionnel spécialisé dans le scalping et l'éducation financière. Découvrez une approche disciplinée et réaliste du trading avec MrTech237.">
+    <meta name="keywords" content="trading professionnel, coaching trading, apprendre le scalping, éducation financière, MrTech237, money management, stratégie de trading">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicon (using an emoji as a placeholder, you can replace it) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+
+    <style>
+        /* --- GLOBAL STYLES & VARIABLES --- */
+        :root {
+            --color-black: #0d0d0d;
+            --color-gold: #FFD700;
+            --color-white: #FFFFFF;
+            --color-grey: #a0a0a0;
+            --font-main: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-black);
+            color: var(--color-white);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            font-weight: 600;
+            color: var(--color-gold);
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 1rem; }
+        h2 { font-size: 2.5rem; margin-bottom: 2rem; text-align: center; }
+        p { color: var(--color-grey); }
+
+        a {
+            text-decoration: none;
+            color: var(--color-gold);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        section {
+            padding: 6rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background-color: var(--color-gold);
+            color: var(--color-black);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            border: 2px solid var(--color-gold);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--color-gold);
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem 0;
+            background-color: rgba(13, 13, 13, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            transition: background-color 0.3s;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-white);
+        }
+
+        .logo img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--color-white);
+            font-weight: 400;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        /* --- HERO SECTION --- */
+        #hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://i.supaimg.com/b5f33a2e-9d59-4a1e-8c3d-cb86bc47a7f9.jpg') no-repeat center center/cover;
+            position: relative;
+        }
+        
+        .hero-content h1 {
+            color: var(--color-white);
+            font-size: 3.5rem;
+        }
+        
+        .hero-content h1 span {
+            color: var(--color-gold);
+            display: block;
+            margin-top: 0.5rem;
+            font-size: 2.5rem;
+        }
+
+        .hero-content p {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            font-size: 1.2rem;
+            color: var(--color-white);
+        }
+
+        /* --- ABOUT SECTION --- */
+        #about .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        #about img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        #about p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* --- SERVICES SECTION --- */
+        #services {
+            background-color: #111;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--color-black);
+            padding: 2.5rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #222;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--color-gold);
+        }
+
+        .service-card .icon {
+            font-size: 3rem;
+            color: var(--color-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--color-white);
+        }
+
+        /* --- GALLERY SECTION --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 1.5rem;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Lightbox styles */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+        }
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 80%;
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+        }
+
+
+        /* --- TESTIMONIALS SECTION --- */
+        #testimonials {
+             background-color: #111;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .testimonial-card {
+            background: var(--color-black);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 5px solid var(--color-gold);
+        }
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 1rem;
+            object-fit: cover;
+        }
+        .testimonial-author h4 {
+            color: var(--color-white);
+            font-weight: 600;
+        }
+
+
+        /* --- WHY CHOOSE US SECTION --- */
+        .checklist {
+            list-style: none;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .checklist li {
+            font-size: 1.2rem;
+            padding: 0.8rem 0;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+        .checklist li:last-child {
+            border-bottom: none;
+        }
+        .checklist li i {
+            color: var(--color-gold);
+            margin-right: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* --- CONTACT SECTION --- */
+        #contact {
+            text-align: center;
+        }
+        .social-icons {
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        .social-icons a {
+            color: var(--color-grey);
+            font-size: 2.5rem;
+            margin: 0 1rem;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .social-icons a:hover {
+            color: var(--color-gold);
+            transform: translateY(-5px);
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background-color: #000;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .footer-socials {
+            margin-bottom: 1rem;
+        }
+        .footer-socials a {
+            color: var(--color-grey);
+            font-size: 1.5rem;
+            margin: 0 0.8rem;
+        }
+        .footer-socials a:hover {
+            color: var(--color-gold);
+        }
+        .footer p {
+            font-size: 0.9rem;
+            color: var(--color-grey);
+        }
+        .footer .disclaimer {
+            font-size: 0.8rem;
+            margin-top: 1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- WHATSAPP FLOATING BUTTON --- */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            transition: transform 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        
+        /* --- RESPONSIVE DESIGN --- */
+        @media(max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .hero-content h1 { font-size: 2.8rem; }
+            .hero-content h1 span { font-size: 2rem; }
+
+            .nav-links {
+                display: none; /* For simplicity. A full mobile menu requires JS */
+            }
+
+            #about .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            #about img {
+                margin-bottom: 2rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#hero" class="logo">
+                <!-- LOGO EMBEDDED IN BASE64 -->
+            
+                MrTech | Trading
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#testimonials">Témoignages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Discipline. Stratégie. Performance.</h1>
+                <p>Découvrez le trading autrement avec MrTech237 | Trading</p>
+                <a href="https://wa.me/237654236716" target="_blank" class="btn">
+                    <i class="fab fa-whatsapp"></i> Contactez-moi sur WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <div class="container">
+                <div class="about-image">
+                    <img src=https://i.supaimg.com/02087997-7952-453e-a796-8d396338a2a4.webp </div>
+                <div class="about-text">
+                    <h2>Qui suis-je ?</h2>
+                    <p>Je suis MrTech237 | Trading, trader professionnel spécialisé. Mon objectif : transmettre une approche disciplinée et réaliste du trading, loin des illusions, pour vous aider à bâtir une stratégie durable.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services">
+            <div class="container">
+                <h2>Mes Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3>Coaching individuel</h3>
+                        <p>Apprentissage personnalisé pour développer vos compétences.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-video"></i></div>
+                        <h3>Formation en ligne</h3>
+                        <p>Vidéos et supports éducatifs pour apprendre pas à pas.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Analyse éducative</h3>
+                        <p>Décryptage des tendances du marché (à but pédagogique).</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-brain"></i></div>
+                        <h3>Accompagnement Mindset</h3>
+                        <p>Gestion des émotions et construction d'un plan de trading solide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery">
+            <div class="container">
+                <h2>Galerie</h2>
+                <div class="gallery-grid">
+                    <!-- INSTRUCTIONS: Remplacez les 'src' des images ci-dessous par les liens de vos propres images. -->
+                    
+                   
+
+                    <!-- IMAGE 2 DE LA GALERIE (Exemple: Graphiques) -->
+                    <div class="gallery-item" data-src="https://i.supaimg.com/69e76148-99d0-4f63-9336-5dd1f3815b97.jpg">
+                        <img src="https://i.supaimg.com/69e76148-99d0-4f63-9336-5dd1f3815b97.jpg">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    
+                    <!-- IMAGE 3 DE LA GALERIE (Exemple: Ambiance professionnelle) -->
+                    <div class="gallery-item" data-src="https://i.supaimg.com/ce2579c9-3cff-4326-bf69-cf4377aeee95.jpg">
+                        <img src="https://i.supaimg.com/ce2579c9-3cff-4326-bf69-cf4377aeee95.jpg">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    
+  <!-- IMAGE 4 DE LA GALERIE (Exemple: Graphiques) -->
+                    <div class="gallery-item" data-src="https://i.supaimg.com/412d428b-7b80-4c2d-9487-e1214c2d1eb4.jpg">
+                        <img src="https://i.supaimg.com/412d428b-7b80-4c2d-9487-e1214c2d1eb4.jpg">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+
+  <!-- IMAGE 5 DE LA GALERIE (Exemple: Graphiques) -->
+                    <div class="gallery-item" data-src="https://i.supaimg.com/b5f33a2e-9d59-4a1e-8c3d-cb86bc47a7f9.jpg">
+                        <img src="https://i.supaimg.com/b5f33a2e-9d59-4a1e-8c3d-cb86bc47a7f9.jpg">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+
+ <!-- IMAGE 6 DE LA GALERIE (Exemple: Graphiques) -->
+                    <div class="gallery-item" data-src="https://i.supaimg.com/80d65b95-2991-4669-8a71-c4765fcdb697.jpg">
+                        <img src="https://i.supaimg.com/80d65b95-2991-4669-8a71-c4765fcdb697.jpg">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+
+
+                    </div>
+
+                    <!-- Ajoutez plus de 'gallery-item' ici si nécessaire -->
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Lightbox Structure -->
+        <div class="lightbox" id="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials">
+            <div class="container">
+                <h2></h2>
+                <div class="testimonials-grid">
+                    <!-- INSTRUCTIONS: Remplacez l'image, le texte et le nom pour chaque témoignage. -->
+
+            
+        </section>
+
+        <!-- WHY CHOOSE US SECTION -->
+        <section id="why-choose-us">
+            <div class="container">
+                <h2>Pourquoi me choisir ?</h2>
+                <ul class="checklist">
+                    <li><i class="fas fa-check-circle"></i>Trader actif spécialisé</li>
+                    <li><i class="fas fa-check-circle"></i>Trader actif professionnel</li>
+                    <li><i class="fas fa-check-circle"></i>Pédagogie claire et réaliste</li>
+                    <li><i class="fas fa-check-circle"></i>Accompagnement personnalisé</li>
+                    <li><i class="fas fa-check-circle"></i>Expérience & discipline avant tout</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <div class="container">
+                <h2>Restons connectés</h2>
+                <p>Suivez-moi sur mes différentes plateformes pour du contenu éducatif régulier.</p>
+                <div class="social-icons">
+                    <a href="https://whatsapp.com/channel/0029VaKAz77JuyAK2iVphz1H" target="_blank" title="Chaîne WhatsApp"><i class="fab fa-whatsapp-square"></i></a>
+                    <a href="https://vm.tiktok.com/ZMHth83E4k85C-o1vax/" target="_blank" title="Tiktok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://youtube.com/@mrtech237?si=5x9UTKsk4SiM5jDc" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://t.me/mrtech237forex_academy" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.instagram.com/Mr.Tech237/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/16poZWW3VW/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                </div>
+                <a href="https://wa.me/237654236716" target="_blank" class="btn">
+                    Discutons de votre projet sur WhatsApp
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/Mr.Tech237/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@mrtech237?si=5x9UTKsk4SiM5jDc" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://t.me/mrtech237forex_academy" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://whatsapp.com/channel/0029VaKAz77JuyAK2iVphz1H" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>© 2025 MrTech237 | Trading – Tous droits réservés</p>
+            <p class="disclaimer">
+                Disclaimer : Le trading comporte des risques. Les performances passées ne garantissent pas les performances futures.
+            </p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/237654236716" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JAVASCRIPT FOR LIGHTBOX -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxClose = document.querySelector('.lightbox-close');
+
+            galleryItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const imgSrc = item.getAttribute('data-src');
+                    lightboxImg.setAttribute('src', imgSrc);
+                    lightbox.style.display = 'flex';
+                });
+            });
+
+            function closeLightbox() {
+                lightbox.style.display = 'none';
+            }
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
